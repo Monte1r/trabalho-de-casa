@@ -1,0 +1,9 @@
+.DS_Store
+.dart-tool/
+.packages
+.idea/
+.vscode/
+build/
+
+
+
